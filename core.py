@@ -439,6 +439,7 @@ def append_month_to_master_simple(
     remaining = [c for c in md.columns if c not in ordered]
     md = md.reindex(columns=ordered + remaining)
 
+
     return md
 
 
